@@ -1,0 +1,17 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot-specific ignores
+*.translation
+
+# Imported textures and samples
+.import/
+export.cfg
+export_credentials.cfg
+
+# Build outputs (uploaded to GitHub Releases separately)
+build/
+*.exe
+*.pck
+*.console.exe
